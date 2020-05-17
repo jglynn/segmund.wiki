@@ -6,6 +6,6 @@
 
 **Third**, there are better ways to invoke Strava API than just using the plain `requests` lib. I see a couple different python strava libs out there, probably worth picking one and swapping in now.
 
-**Fourth**, it's probably best if we generate the segment results and aggregate total time to start with. It also needs to make sure that the athlete performed the HOP segment for their segment data to count. Building on that we could perhaps do some cool charting stuff or week-to-week tracking, who knows. We may need to persist the results.  
+**Fourth**, it's probably best if we generate the segment results and aggregate total time to start with. It also needs to make sure that the athlete performed the HOP segment for their segment data to count. Given the limits on the public API we may want to consider some options there for when to run it and making sure we filter the data to the correct date. We may need to persist the results given that API limitation. As things evolve, we might be able to layer on some cool features; eg. week-to-week tracking/scoring, maybe some fancy charting, who knows. I look at this as a fun little hobby project. 
 
-**Finally**, apparently this problem has already been solved in a really elegant way. It was so nice that Strava shut him down for C&D. 😄 https://github.com/slashdotdash/segment-challenge 
+**Finally**, apparently this problem has already been solved in a really elegant way. It was so nice that Strava shut him down for C&D. 😄 https://github.com/slashdotdash/segment-challenge If I have time I might try getting this running locally to see what it looks like.
